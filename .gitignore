@@ -1,0 +1,4 @@
+# The repo is public. Keep the handoff notes and any credentials out of it.
+HANDOFF.md
+client_secret*.json
+rclone.conf*
